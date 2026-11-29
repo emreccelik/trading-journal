@@ -1,5 +1,11 @@
-import TradeBoard from "@/components/trade-board";
+import HeroSection from "@/components/hero-section";
+import LandingHeader from "@/components/landing-header";
 
 export default function Home() {
-  return <TradeBoard />;
+  return (
+    <>
+      <LandingHeader />
+      <HeroSection />
+    </>
+  );
 }
